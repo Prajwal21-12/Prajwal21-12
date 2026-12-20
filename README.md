@@ -16,7 +16,7 @@
 </div>
 ## 👨‍💻 About Me
 
-I'm **Prajwal Harihar**, a 3rd-year Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**.
+I'm **Prajwal Harihara**, a 3rd-year Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**.
 
 - 🤖 Interested in **AI/ML and Generative AI**
 - 🌐 Building **Full-Stack applications**
@@ -105,7 +105,7 @@ An AI/ML project focused on providing technology-driven advisory support for agr
 - 🤖 AI/ML-related components
 - 🌐 Application development
 
-🌐 [Live Demo](https://smart-crop-advisory-system-snowy-two.vercel.app/)
+🌐 [Live Demo](https://smartcropadvisorysystem.vercel.app/)
 
 ## 📚 Currently Learning
 
