@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Prajwal Harihar
+# 👋 Hi, I'm Prajwal Harihara
 
 ### 🤖 AI Engineer • Full-Stack Developer
 
